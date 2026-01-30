@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+.vscode/
+my-original-settings/
+dummy_table.md

@@ -1,0 +1,17 @@
+{
+    // Global markdownlint-cli2 configuration
+    // Custom rules for auto-fixing markdown issues
+    "customRules": [
+        "./markdownlint-rules/md040-autofix.js",
+        "./markdownlint-rules/md060-autofix.js"
+    ],
+
+    // Rule configurations - extends shared config
+    "config": {
+        "extends": "./.markdownlint.jsonc"
+        // MD060 is now auto-fixed by md060-autofix.js custom rule
+    },
+
+    // Ignore common directories
+    "ignores": ["node_modules/**", ".git/**"]
+}

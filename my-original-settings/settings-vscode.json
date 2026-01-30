@@ -1,0 +1,129 @@
+{
+  "terminal.integrated.rendererType": "dom",
+  "gitlens.views.fileHistory.enabled": true,
+  "python.formatting.blackArgs": ["--line-length", "88"],
+  "[json]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "javascript.updateImportsOnFileMove.enabled": "always",
+  "tailwindCSS.emmetCompletions": true,
+
+  "editor.minimap.enabled": true,
+  "gitlens.keymap": "alternate",
+  "[javascript]": {
+    "editor.defaultFormatter": "esbenp.prettier-vscode"
+  },
+  "typescript.tsdk": "/usr/local/lib/node_modules/typescript/lib",
+  "breadcrumbs.enabled": true,
+  "files.trimTrailingWhitespace": true,
+  "[markdown]": {
+    "editor.defaultFormatter": "yzhang.markdown-all-in-one"
+  },
+  "vsintellicode.modify.editor.suggestSelection": "automaticallyOverrodeDefaultValue",
+  "editor.rulers": [100],
+  "explorer.confirmDelete": false,
+  "workbench.editorAssociations": {
+    "*.ipynb": "jupyter-notebook"
+  },
+  "editor.accessibilitySupport": "off",
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact"
+  },
+  "redhat.telemetry.enabled": true,
+  "files.associations": {
+    "*.svg": "html",
+    "*.njk": "twig",
+    "*.html": "html",
+    ".coveragerc": "ini"
+  },
+  "editor.suggestSelection": "first",
+  "explorer.confirmDragAndDrop": false,
+  "java.refactor.renameFromFileExplorer": "autoApply",
+  "notebook.cellToolbarLocation": {
+    "default": "right",
+    "jupyter-notebook": "left"
+  },
+  "workbench.iconTheme": "vscode-icons",
+  "python.linting.pycodestyleEnabled": false,
+  "editor.maxTokenizationLineLength": 2000000,
+  "security.workspace.trust.untrustedFiles": "open",
+  "vsonline.authentication.accountProvider": "Microsoft",
+  "java.semanticHighlighting.enabled": false,
+  "gitlens.advanced.messages": {
+    "suppressShowKeyBindingsNotice": true
+  },
+  "codespaces.accountProvider": "Microsoft",
+  "gitlens.historyExplorer.enabled": true,
+  "[python]": {
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit",
+      "source.fixAll": "explicit"
+    },
+    "editor.defaultFormatter": "charliermarsh.ruff",
+    "editor.formatOnSave": true,
+    "editor.formatOnType": true
+  },
+  "workbench.sideBar.location": "right",
+  "python.languageServer": "Pylance",
+  "python.formatting.provider": "black",
+  "python.linting.pylintArgs": ["--enable=W0401,W0611,W0614"],
+  "vsonline.accountProvider": "Microsoft",
+  "git.autofetch": true,
+  "terminal.integrated.env.osx": {
+    "FIG_NEW_SESSION": "1"
+  },
+  "git.enableCommitSigning": true,
+  "gitlens.views.branches.files.layout": "tree",
+  "codeQL.telemetry.enableTelemetry": true,
+  "workbench.colorTheme": "Tomorrow Night Blue",
+  "workbench.colorCustomizations": {
+    "[GitHub Dark High Contrast]": {
+      "textPreformat.foreground": "#347890",
+      "textLink.activeForeground": "#347890",
+      "textLink.foreground": "#347890"
+    }
+  },
+  "vsicons.dontShowNewVersionMessage": true,
+  "editor.inlineSuggest.enabled": true,
+  "githubPullRequests.pullBranch": "never",
+  "reorder-python-imports.args": [
+    "--application-directories=.:src",
+    "--add-import 'from __future__ import absolute_import'",
+    "--add-import 'from __future__ import division'",
+    "--add-import 'from __future__ import print_function'"
+  ],
+  "python.autoComplete.extraPaths": [],
+  "python.analysis.extraPaths": [],
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false,
+    "yaml": false,
+    "php": true,
+    "python": "true",
+    "rust": "true"
+  },
+  "prettier.trailingComma": "none",
+  "workbench.settings.useSplitJSON": false,
+  "[jsonc]": {
+    "editor.quickSuggestions": {
+      "strings": true
+    },
+    "editor.suggest.insertMode": "replace"
+  },
+  "json.schemas": [
+    {
+      "schema": {
+        "allowTrailingCommas": false
+      }
+    }
+  ],
+  "workbench.startupEditor": "none",
+  "window.zoomLevel": 2,
+  "github.copilot.editor.enableAutoCompletions": true,
+  "notebook.output.textLineLimit": 3000,
+  "jupyter.askForKernelRestart": false,
+  "git.openRepositoryInParentFolders": "never",
+  "docker.extension.enableComposeLanguageServer": false
+}

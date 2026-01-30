@@ -1,0 +1,11 @@
+{
+    // Shared markdownlint rule configuration
+    // Used by both VS Code extension and markdownlint-cli2
+
+    // Disable line-length check - cannot be auto-fixed and breaks formatter
+    "MD013": false,
+
+    // Disable "emphasis used instead of heading" - highly contextual, no reliable autofix.
+    // Standalone emphasis is often intentional (e.g., AI-generated callouts), not a heading.
+    "MD036": false
+}
